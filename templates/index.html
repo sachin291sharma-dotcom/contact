@@ -1,0 +1,19 @@
+{% extends "abc.html" %}
+{% load static %}
+
+{% block body %}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            <!-- Your Ice Cream Image -->
+            <img class="img-fluid rounded mb-4" src="{% static 'c:\Users\saura\Downloads\html-code-preview-1443328.jpg' %}"
+                 alt="Sachin Ice Creams" 
+                 style="max-width: 400px; max-height: 300px;">
+            
+            <h2>Welcome to Sachin Ice Creams</h2>
+            <p>THIS IS YOUR BLOCK body with image!</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
